@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/abhiabhinaya3112-commits/exp5.git'
+                    url: 'https://github.com/abhiabhinaya3112-commits/expo5.git'
             }
         }
 
